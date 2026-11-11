@@ -165,6 +165,10 @@ git checkout v0.3.1     # historical snapshot stays accessible via tag
 
 Migration: the generated specs cover everything the v0.3.x manual specs did and substantially more. Most consumers will just point at `specs/generated/14.1.2.0.0.yaml` (or whichever version they target). The endpoint paths are identical — only the spec file layout changed.
 
+## Built on this spec
+
+- [WLS Cockpit](https://github.com/alsaiz-es/wls-cockpit) — a local operations cockpit for WebLogic Server 12.2.1.4 and 14.1.2 (servers, deployments, data sources, JMS, logs, alerts). Its typed REST client is generated from the 12.2.1.4 and 14.1.2 specs of this repository. Run it with `npx wls-cockpit`.
+
 ## Oracle documentation references
 
 - [Administering WebLogic Server with RESTful Management Services (14.1.1.0)](https://docs.oracle.com/en/middleware/standalone/weblogic-server/14.1.1.0/wlrur/index.html)
