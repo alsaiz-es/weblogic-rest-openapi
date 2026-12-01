@@ -966,6 +966,12 @@ then corrects it with behaviour observed against live domains.</p>
 <p>Behaviour that surprises anyone writing a client, each one verified against a live domain:</p>
 <ul>{quirk_items}</ul>
 <p><a href="quirks/index.html">All {len(site.quirks)} quirks →</a></p>
+<h2>Built on this spec</h2>
+<p><a href="https://alsaiz-es.github.io/wls-cockpit/">WLS Cockpit</a> — an open-source operations
+dashboard for WebLogic Server 12.2.1.4 and 14.1.2: servers, deployments, data sources, JMS, logs
+and alerts. Its typed REST client is generated from the 12.2.1.4 and 14.1.2 specs of this project.
+Run it with <code>npx wls-cockpit</code>
+(<a href="https://github.com/alsaiz-es/wls-cockpit">source on GitHub</a>).</p>
 <h2>How it is built</h2>
 <p>Schemas, paths and actions are generated from the harvested MBean YAMLs that Oracle ships in
 weblogic-remote-console (~830 MBeans per version), then refined with editorial overlays: quirks,
